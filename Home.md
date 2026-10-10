@@ -3,7 +3,7 @@ textbook problem to "how many rubber ducks would it take to stop a freight train
 get the number, the equation it came from (with its source), every assumption spelled out,
 units checked from start to finish, and an honest confidence score.
 
-Check the full docs at [askphysics.vercel.app/docs](https://askphysics.vercel.app/docs/)
+Check the full docs at [askphysics.vercel.app/docs](https://askphysics.vercel.app/docs/).
 
 It runs on your machine, costs nothing, and calls no outside service. The language work is
 done by our own small models, the [Fermi models](The-Fermi-Models), trained from scratch. The math
